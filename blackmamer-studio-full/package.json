@@ -1,0 +1,8 @@
+{
+  "name": "blackmamer-license-functions",
+  "version": "1.0.0",
+  "description": "Netlify Functions untuk sistem license key BlackMamer Studio",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
